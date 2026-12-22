@@ -2,9 +2,16 @@
 
 This project builds a **complete ML pipeline** to predict water quality from raw sensor data using tools like **Apache Airflow**, **Great Expectations**, **PostgreSQL**, **Streamlit**, **FastAPI**, and **Grafana**.
 
+
+## 📌 What is available in this repository
+
+This academic project repository contains [model training and evaluation](Ml_model.py), [data preprocessing notebook](Data_Process/data%20preprocess.ipynb), [FastAPI backend](fast_api/fast_api.py), [Streamlit UI](streamlit/streamlit_app.py) and [PostgreSQL schema](setup.sql). The model training code includes Random Forest classification and accuracy, precision, recall, F1 and ROC-AUC evaluation. The UI supports single and batch predictions and previous prediction history.
+
+The wider pipeline architecture and environment notes below document the broader academic project. Some directories, datasets and supporting orchestration files described below are not included in this repository snapshot; they are required to run the full pipeline. No live deployment is claimed.
+
 ---
 
-## 📁 Project Structure
+## 📁 Full Academic Project Structure (reference)
 
 ```
 ml_pipeline_project/
